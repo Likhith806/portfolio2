@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V. Sai Likhith - Full Stack Java Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="scroll-smooth">
+    <header>
+        <nav>
+            <div class="logo">SLV</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a onclick="scrollToSection('home')">Home</a></li>
+                <li><a onclick="scrollToSection('summary')">Summary</a></li>
+                <li><a onclick="scrollToSection('education')">Education</a></li>
+                <li><a onclick="scrollToSection('skills')">Skills</a></li>
+                <li><a onclick="scrollToSection('experience')">Experience</a></li>
+                <li><a onclick="scrollToSection('projects')">Projects</a></li>
+                <li><a onclick="scrollToSection('certifications')">Certifications</a></li>
+                <li><a onclick="scrollToSection('achievements')">Achievements</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <h1>V. Sai Likhith</h1>
+            <h2>Full Stack Java Developer</h2>
+            <p>Building Scalable, Secure, and Quality-Driven Applications with Modern Technologies</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <a href="mailto:slv8067@gmail.com">slv8067@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <a href="tel:+919019198020">+91-9019198020</a>
+                </div>
+                <div class="contact-item">
+                    <span>💼</span>
+                    <a href="https://linkedin.com/in/likhithslv" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+                <!-- <div class="hero-image">
+                    <img id="profileImage" alt="V. Sai Likhith" class="profile-pic">
+                </div> -->
+                <!-- <div class="hero-image">
+                    <img id="profileImage" src="img2prt.jpg" alt="V. Sai Likhith" class="profile-pic">
+                </div> -->
+                <div class="hero-image">
+                    <img  src="img3prt.jpg"  alt="V. Sai Likhith" class="profile-pic">
+                </div>
+
+        </div>
+
+    <main>
+        <section id="summary">
+            <h2>Professional Summary</h2>
+            <p class="summary-text">
+                <!-- Full Stack Java Developer skilled in Java, Spring Boot, Hibernate, SQL, REST APIs, and front-end technologies. 
+                Hands-on experience in web development, Manual testing, and database management. Adept at Agile/Scrum workflow, 
+                Git version control, and building scalable, secure applications. -->
+                I am a passionate Full Stack Java Developer with hands-on experience in designing, developing, and testing dynamic web applications. I specialize in Java, Spring Boot, Hibernate, MySQL, HTML, CSS, and JavaScript, and have a strong understanding of RESTful API development and database integration. My approach to development focuses on creating scalable, maintainable, and high-performance applications that enhance user experience and meet business needs.
+                <br>
+                In addition to development, I have a keen interest in Software Testing — both manual and automation — ensuring that every product I work on meets the highest quality standards. I’m skilled in using tools like Postman, Selenium, and Git/GitHub for API validation, automation testing, and version control.
+                <br>
+                I enjoy collaborating in Agile/Scrum environments, where continuous learning, teamwork, and adaptability drive success. My goal is to contribute to innovative projects that combine the best of development and testing to deliver reliable, end-to-end software solutions.
+                
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-card">
+                <h3>Sai Vidya Institute of Technology</h3>
+                <p class="degree">B.Tech in Computer Science</p>
+                <div class="details">
+                    <span>📍 Bengaluru, India</span>
+                    <span>📊 CGPA: 8.1</span>
+                    <span>📅 Dec 2020 – Jul 2024</span>
+                </div>
+            </div>
+            <div class="education-card">
+                <h3>Bhaysham Institute</h3>
+                <p class="degree">Pre-Univercity</p>
+                <div class="details">
+                    <span>📍 Andhra Pradesh, India</span>
+                    <span>📊 CGPA: 9.1</span>
+                    <span>📅 Jul 2018 – jun 2020 </span>
+                </div>
+            </div>
+            <div class="education-card">
+                <h3>Montessori High school</h3>
+                <p class="degree">10th</p>
+                <div class="details">
+                    <span>📍 Andhra Pradesh, India</span>
+                    <span>📊 CGPA: 9.7</span>
+                    <span>📅 Feb 2017 – Mar 2018</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category"><h3>Languages</h3><p>Java, SQL</p></div>
+                <div class="skill-category"><h3>Frontend</h3><p>HTML, CSS, JavaScript</p></div>
+                <div class="skill-category"><h3>Backend/Frameworks</h3><p>Hibernate, Spring, Spring Boot</p></div>
+                <div class="skill-category"><h3>Databases</h3><p>MySQL</p></div>
+                <div class="skill-category"><h3>APIs/Tools</h3><p>REST API, Postman, Swagger, JDBC</p></div>
+                <div class="skill-category"><h3>Build Tools</h3><p>Maven</p></div>
+                <div class="skill-category"><h3>Testing</h3><p>LABVIEW, Manual Testing, SDLC, STLC</p></div>
+                <div class="skill-category"><h3>Version Control</h3><p>Git, GitHub</p></div>
+                <div class="skill-category"><h3>Methodologies</h3><p>Agile, Scrum</p></div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h3>Intern – Software & Data Validation</h3>
+                        <p class="company">TEDLinx, Bengaluru, India</p>
+                    </div>
+                    <span class="duration">Jun 2025 – Oct 2025</span>
+                </div>
+                <ul>
+                    <li>Developed and tested Spring Boot applications with REST APIs</li>
+                    <li>Worked on MySQL queries, schema design, and JDBC integration</li>
+                    <li>Performed automation testing using Selenium and manual validation</li>
+                    <li>Followed Agile methodology, participated in Scrum, used Git/GitHub</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h3>Front-End Developer Intern</h3>
+                        <p class="company">Varcon Technologies, Bengaluru, India</p>
+                    </div>
+                    <span class="duration">Apr 2024 – May 2024</span>
+                </div>
+                <ul>
+                    <li>Developed responsive web interfaces using HTML, CSS, JavaScript and integrated with backend APIs</li>
+                    <li>Collaborated with backend team for seamless REST API integration</li>
+                    <li>Worked in a Scrum environment using GitHub</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Hospital Database Management System</h3>
+                    <ul>
+                        <li>Full-stack web app using Spring Boot, HTML, CSS, JS</li>
+                        <li>Built REST APIs for patient, doctor, appointment management</li>
+                        <li>Tested via Postman and Swagger</li>
+                        <li>Integrated MySQL for CRUD operations and secure data handling</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>To-Do List Application</h3>
+                    <ul>
+                        <li>Developed a CRUD-based web application for task management</li>
+                        <li>Used Java, JDBC, and MySQL</li>
+                        <li>Implemented RESTful endpoints for task operations</li>
+                        <li>Designed responsive front-end interface</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <div class="cert-list">
+                <div class="cert-item">
+                    <h3>Java Full Stack Development</h3>
+                    <p>Spring Boot, Hibernate, REST APIs, SQL, Testing</p>
+                
+            </div>
+            </div>
+            <div class="cert-list">
+                <div class="cert-item">
+                    <h3>Web Development Bootcamp</h3>
+                    <p>HTML, CSS, JavaScript</p>
+                </div>
+            </div>
+            <br>
+                
+        </section>
+
+        <section id="achievements">
+            <h2>Achievements</h2>
+            <div class="achievement-list">
+                <div class="achievement-item">
+                    🏆 Selected for Karnataka State Council for Science and Technology (KSCST) with final-year project
+                </div>
+                <div class="achievement-item">
+                    🏀 Winner – Inter College Basketball Tournament
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 V. Sai Likhith. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
